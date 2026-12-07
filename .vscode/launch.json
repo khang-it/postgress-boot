@@ -1,0 +1,14 @@
+{
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Spring Boot-PostgressApplication<postgress>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.sample.postgress.PostgressApplication",
+      "projectName": "postgress",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ]
+}

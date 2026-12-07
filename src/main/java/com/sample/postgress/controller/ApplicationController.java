@@ -16,13 +16,13 @@ import com.sample.postgress.entity.Employee;
 import com.sample.postgress.service.EmployeeService;
 
 @RestController
-@RequestMapping("/postgressApp")
+@RequestMapping("/skyx")
 public class ApplicationController {
 
 	@Resource 
 	EmployeeService employeeService;
 	
-	@GetMapping(value = "/employeeList")
+	@GetMapping(value = "/employee-list")
 	public List<Employee> getEmployees() {
 		return employeeService.findAll();
 	
